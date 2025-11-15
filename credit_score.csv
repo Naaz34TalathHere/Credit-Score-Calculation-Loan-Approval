@@ -1,0 +1,11 @@
+Age,Gender,Income,Education,Marital Status,Number of Children,Home Ownership,Credit Score
+25,Female,50000,Bachelor's Degree,Single,0,Rented,High
+30,Male,100000,Master's Degree,Married,2,Owned,High
+35,Female,75000,Doctorate,Married,1,Owned,High
+40,Male,125000,High School Diploma,Single,0,Owned,High
+45,Female,100000,Bachelor's Degree,Married,3,Owned,High
+50,Male,150000,Master's Degree,Married,0,Owned,High
+26,Female,40000,Associate,Single,0,Rented,Medium
+29,Male,45000,Bachelor's Degree,Single,0,Rented,Low
+34,Female,65000,Master's Degree,Married,1,Owned,Medium
+41,Male,85000,Bachelor's Degree,Married,2,Owned,High

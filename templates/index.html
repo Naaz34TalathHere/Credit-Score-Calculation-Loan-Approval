@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head><title>Credit & Loan</title></head>
+<body>
+<h2>Credit Score & Loan Approval</h2>
+<form method="post" action="/predict">
+  <h3>Applicant Info</h3>
+  Age: <input name="age" type="number" required><br>
+  Gender: <select name="gender"><option>Male</option><option>Female</option></select><br>
+  Income (monthly): <input name="income" type="number" required><br>
+  Education: <select name="education"><option>Graduate</option><option>Not Graduate</option><option>Doctorate</option><option>Bachelor's Degree</option></select><br>
+  Marital: <select name="marital"><option>Single</option><option>Married</option></select><br>
+  Children: <input name="children" type="number" value="0"><br>
+  Home: <select name="home"><option>Owned</option><option>Rented</option></select><br>
+  <h3>Loan Info</h3>
+  Loan Amount: <input name="loan_amount" type="number" required><br>
+  Loan Term (months): <input name="loan_term" type="number" required><br>
+  CIBIL Score: <input name="cibil" type="number"><br>
+  Annual Income (optional): <input name="income_annum" type="number"><br>
+  Residential Assets: <input name="res_assets" type="number"><br>
+  Commercial Assets: <input name="comm_assets" type="number"><br>
+  Luxury Assets: <input name="lux_assets" type="number"><br>
+  Bank Asset Value: <input name="bank_asset" type="number"><br>
+  Self Employed: <select name="self_employed"><option>No</option><option>Yes</option></select><br>
+  <button type="submit">Submit</button>
+</form>
+</body>
+</html>
